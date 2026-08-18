@@ -6,6 +6,8 @@ with icons and lines.
 
 It runs in your browser, works offline, and can be installed locally.
 
+[![A map open in Metroidvania Map Maker, with the toolbar above the canvas and panels down each side.](images/app-window.png)](images/app-window.png)
+
 [Open the app](https://kassanu.github.io/metroidvania-map-maker/) ·
 [Source on GitHub](https://github.com/Kassanu/metroidvania-map-maker)
 
