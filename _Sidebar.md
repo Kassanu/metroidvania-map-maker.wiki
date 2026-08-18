@@ -4,31 +4,46 @@
 
 - [Introduction](Introduction)
 - [Installing the app](Installing-the-app)
-- [Getting help](Getting-help)
 - [Configuring the app](Configuring-the-app)
+- [Getting help](Getting-help)
 
-**Using Metroidvania Map Maker**
+**Concepts**
 
-- [How a map is built](How-a-map-is-built)
-- [The interface tour](The-interface-tour)
-- [Navigating the map](Navigating-the-map)
-- [Draw/Edit](Draw-Edit)
-- [Select/Move](Select-Move)
-- [Door](Door)
-- [Markup](Markup)
-- [Selection and the clipboard](Selection-and-the-clipboard)
-- [Undo and history](Undo-and-history)
-- [Maps and tabs](Maps-and-tabs)
+- [Maps](Maps)
 - [Areas](Areas)
+- [Rooms](Rooms)
+- [Doors and transitions](Doors-and-transitions)
+- [Icons](Icons)
+- [Lines](Lines)
+
+**Interface**
+
+- [Regions](Regions)
+- [Menu bar](Menu-bar)
+- [Toolbar](Toolbar)
+- [Tab bar](Tab-bar)
+- [Sidebars and panels](Sidebars-and-panels)
 - [The Hierarchy](The-Hierarchy)
 - [The Inspector](The-Inspector)
-- [The Icon Library](The-Icon-Library)
-- [View options](View-options)
+- [Navigating the map](Navigating-the-map)
+- [Overlays](Overlays)
 - [Zen mode](Zen-mode)
-- [Saving and opening](Saving-and-opening)
-- [Recent files and permissions](Recent-files-and-permissions)
-- [Autosave and recovery](Autosave-and-recovery)
-- [Repaired files](Repaired-files)
+- [Undo and redo](Undo-and-redo)
+
+**Modes**
+
+- [Room Mode](Room-Mode)
+- [Object Mode](Object-Mode)
+- [Door Mode](Door-Mode)
+- [Markup Mode](Markup-Mode)
+  - [The Icon Library](The-Icon-Library)
+
+**Files**
+
+- [Browser differences](Browser-differences)
+- [Opening and saving](Opening-and-saving)
+- [Recent files](Recent-files)
+- [Recovering unsaved work](Recovering-unsaved-work)
 
 **Reference**
 
@@ -37,6 +52,10 @@
 - [Size limits](Size-limits)
 - [Glossary](Glossary)
 
-[Troubleshooting](Troubleshooting)
+**Troubleshooting**
+
+- [When a file will not open](When-a-file-will-not-open)
+- [When a file needs repairs](When-a-file-needs-repairs)
+- [Save keeps downloading a copy](Save-keeps-downloading-a-copy)
 
 [Showcase](Showcase)

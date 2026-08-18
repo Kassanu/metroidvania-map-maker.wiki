@@ -1,3 +1,3 @@
 # The Inspector
 
-The Inspector panel: the name, notes and appearance of whatever is selected.
+The panel that shows the name, notes and appearance of whatever is selected.

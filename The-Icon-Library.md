@@ -1,3 +1,3 @@
 # The Icon Library
 
-The Icon Library panel: searching it, and placing an icon on the map.
+Searching the icons and arming one to place, which is possible only in Markup Mode.
